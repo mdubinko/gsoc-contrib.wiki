@@ -24,7 +24,7 @@ The area around the rectangular yellow transformer has markings and clips for an
 **IMPORTANT NOTE:** the indicated fastener can NOT be removed from this side--there is a nut holding it in place. 
 
 Visible silicon:
-* Cirrus Logic CS4272 28-pin - 24-Bit, 192 kHz Stereo Codec
+* Cirrus Logic [CS4272](https://www.cirrus.com/products/cs4272/) 28-pin - 24-Bit, 192 kHz Stereo Codec
 * N5532 low noise op amp
 * LM386 audio amplifier near speaker connector
 * 4925D mosfet
@@ -53,6 +53,7 @@ Immediately visible silicon:
 * PCF8563 real time clock
 
 The central castellated board is identified in boot messages as a Cubieboard2, perhaps an analogue to the Raspberry Pi "compute module". Note the unpopulated RF connectors. Even if this board supports wifi, there are no antennas to be seen. (Not that they'd work well inside a metal box.)
+
 And wow, that's a CR1220 lithium battery buried all the way inside here.
 
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Cubieboard2.jpg)
@@ -62,8 +63,8 @@ In situ, the shield (with original fingerprints) was already partially off. If t
 
 Visible silicon:
 * Allwinner A20 dual core Cortex A7 + GPU
-* 2x Skyhinx H5TQ4G63CFR- (NWMGU501HN) SDRAM
-* FORESEE NCEMAM6G-08G EMMC (basically flash) storage
+* 2x Skyhinx [H5TQ4G63CFR](https://www.skhynix.com/eolproducts.view.do?pronm=DDR3+SDRAM&srnm=H5TQ4G63CFR&rk=19&rc=consumer) (NWMGU501HN) SDRAM DDR3 each 4Gib (gigabit) for a total of 1GiB (gigabyte) RAM
+* FORESEE [NCEMAM6G-08G](http://www.kindlehk.com/updatefile/file/20190411083442_47476.pdf) eMMC (basically flash) storage -- this appears to be 8GiB (gigabytes)
 * AXP209 power management
 * metal can AP6210 -- an apparently unused Wifi + Bluetooth module
 
