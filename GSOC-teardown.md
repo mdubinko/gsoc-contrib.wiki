@@ -19,18 +19,19 @@ Fig 5: Back side. The entire back face hinges open (held only by the warranty st
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Back_Board.jpg)
 Fig 6: Revealing the backside interface board.
 
-The area around the rectangular yellow transformer has markings and clips for an RF shield, though none present.
+The area around the rectangular yellow transformer, which seems to be a switching power supply, has markings and clips for an RF shield, though none present.
 
-**IMPORTANT NOTE:** the indicated fastener can NOT be removed from this side--there is a nut holding it in place. 
+**IMPORTANT NOTE:** the indicated fastener (upper left) can NOT be removed from this side--there is an inaccessible nut holding it in place. 
 
 Visible silicon:
 * Cirrus Logic [CS4272](https://www.cirrus.com/products/cs4272/) 28-pin - 24-Bit, 192 kHz Stereo Codec
 * N5532 low noise op amp
 * LM386 audio amplifier near speaker connector
-* 4925D mosfet
+* 4925D power mosfet
 * LTGKR LT3999 DC/DC driver
 * 4075-2 A#846 3288 ultra low noise amplifier
 * 5066 J8657 maybe RF power module?
+
 Topmost relay has visible burn marks? Maybe flux?
 
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Front_Panel_Removed.jpg)
