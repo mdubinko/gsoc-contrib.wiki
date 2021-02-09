@@ -1,4 +1,4 @@
-Xiegu GSOC teardown
+[Xiegu GSOC](https://www.radioddity.com/products/xiegu-gsoc) teardown
 This device is marketed as a "Universal" controller and data terminal. Let's see how universal it is.
 
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Right_Endcap.jpg)
