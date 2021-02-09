@@ -35,6 +35,8 @@ Visible silicon:
 
 Topmost relay has visible burn marks? Maybe flux?
 
+Note the separate ground plane on the power supply section of the board, with generous isolation. The bare parts of the board allow one to see through the board against a strong light. This is a two-layer board.
+
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Front_Panel_Removed.jpg)
 Fig 7: Behind the front panel
 
@@ -54,12 +56,18 @@ Immediately visible silicon:
 * GT811 inside smaller Flex PCB - touch screen controller
 * PCF8563 real time clock
 
-The central castellated board is identified in boot messages as a Cubieboard2, perhaps an analogue to the Raspberry Pi "compute module". Note the unpopulated RF connectors. Even if this board supports wifi, there are no antennas to be seen. (Not that they'd work well inside a metal box.)
+Note unpopulated connector footprints & flat flex connectors. What are those for? The top-right footprint might be USB micro/OTG. Along the bottom edge next to the rotary encoder cutout is a two pin connector. Battery?? And on either side of the populated flat flex connectors, are two unpopulated ones. Not sure what those are for.
 
-And wow, that's a CR1220 lithium battery buried all the way inside here.
+The LCD connector is a 40-pin Low Voltage Differential Signaling (LVDS) connection, directly supported by the A20. From the PCB layout, though, it's hard to see how traces get from the connector to central mainboard. The opposite side of this board is almost entirely covered by an LCD panel that is quite aggressively stuck down, complicating the tracing of any vias in the PCB.
+
+And wow, that's a CR1220 lithium battery buried all the way down here.
 
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Cubieboard2.jpg)
 Fig 9: Cubieboard2
+
+The central castellated board is identified in boot messages as a Cubieboard2, perhaps an analogue to the Raspberry Pi "compute module". Note the unpopulated RF connectors. Even if this board supports wifi, there are no antennas to be seen. (Not that they'd work well inside a metal box.)
+
+I wonder what those tactile switches would do to a running GSOC...
 
 In situ, the shield (with original fingerprints) was already partially off. If this is common outcome of the manufacturing process, it might help explain some of the RF spurs users have reported.
 
