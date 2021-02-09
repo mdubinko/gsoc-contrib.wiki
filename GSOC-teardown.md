@@ -2,7 +2,7 @@ Xiegu GSOC teardown
 This device is marketed as a "Universal" controller and data terminal. Let's see how universal it is.
 
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Right_Endcap.jpg)
-Fig 1: Outer shell, right endcap. 2mm hex driver needed. Nearly all visible fasteners are 2mm.
+Fig 1: Outer shell, right endcap. Unless noted, all fasteners require a 2mm hex driver.
 
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Right_Endcap_Removed.jpg)
 Fig 2: Peeking inside right endcap.
@@ -21,10 +21,11 @@ Fig 6: Revealing the backside interface board.
 
 The area around the rectangular yellow transformer, which seems to be a switching power supply, has markings and clips for an RF shield, though none present.
 
-**IMPORTANT NOTE:** the indicated fastener (upper left) can NOT be removed from this side--there is an inaccessible nut holding it in place. 
+**IMPORTANT NOTE:** the indicated fastener (upper left) can NOT be removed from this side--there is an inaccessible nut holding it in place. In general, if a hex bolt seems too difficult to turn, look for another way in.
 
 Visible silicon:
-* Cirrus Logic [CS4272](https://www.cirrus.com/products/cs4272/) 28-pin - 24-Bit, 192 kHz Stereo Codec
+* Cirrus Logic [CS4272](https://www.cirrus.com/products/cs4272/) 28-pin SSOP - 24-Bit, 192 kHz Stereo Codec
+* [5351](https://cdn-shop.adafruit.com/datasheets/Si5351.pdf) popular RF clock generator
 * N5532 low noise op amp
 * LM386 audio amplifier near speaker connector
 * 4925D power mosfet
@@ -37,9 +38,9 @@ Topmost relay has visible burn marks? Maybe flux?
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Front_Panel_Removed.jpg)
 Fig 7: Behind the front panel
 
-Pull off both of the nested knobs on the front panel, and with 4 more 2mm allen screws removed from the top and bottom faces, the front panel will pull away. Disconnect the (extremely nice!) custom rotary encoder attached to the front panel, and put the whole panel aside.
+Pull off both of the nested knobs on the front panel, and with 4 more 2mm hex screws removed from the top and bottom faces, the front panel will pull away. Disconnect the (extremely nice!) custom rotary encoder attached to the front panel, and put the whole panel aside.
 
-Remove 3 2mm allen screws from nearby the rotary encoder, and 2 1.5mm allen screws on the opposite end of the board. I removed the front facing ones, leaving the back ones in tact. Note that along the bottom are two very fragile flat flex connectors for the LCD and touchscreen. Take care not to tear these.
+Remove 3 2mm hex screws from nearby the rotary encoder, and 2 1.5mm hex screws on the opposite end of the board. I removed the front facing ones, leaving the back ones in tact. Note that along the bottom are two very fragile flat flex connectors for the LCD and touchscreen. Take care not to tear these.
 
 The front and back boards are held together with a 2x25 connector, that requires a significant amount of force to separate. Carefully pull the two boards apart, being careful not to bend the pins.
 
@@ -60,11 +61,11 @@ And wow, that's a CR1220 lithium battery buried all the way inside here.
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Cubieboard2.jpg)
 Fig 9: Cubieboard2
 
-In situ, the shield (with original fingerprints) was already partially off. If this is common, it might help explain some of the RF spurs users have reported. Anyway, the main mainboard looks like this....
+In situ, the shield (with original fingerprints) was already partially off. If this is common outcome of the manufacturing process, it might help explain some of the RF spurs users have reported.
 
 Visible silicon:
 * Allwinner A20 dual core Cortex A7 + GPU
-* 2x Skyhinx [H5TQ4G63CFR](https://www.skhynix.com/eolproducts.view.do?pronm=DDR3+SDRAM&srnm=H5TQ4G63CFR&rk=19&rc=consumer) (NWMGU501HN) SDRAM DDR3 each 4Gib (gigabit) for a total of 1GiB (gigabyte) RAM
+* 2x Skhyinx [H5TQ4G63CFR](https://www.skhynix.com/eolproducts.view.do?pronm=DDR3+SDRAM&srnm=H5TQ4G63CFR&rk=19&rc=consumer) (NWMGU501HN) SDRAM DDR3 each 4Gib (gigabit) for a total of 1GiB (gigabyte) RAM
 * FORESEE [NCEMAM6G-08G](http://www.kindlehk.com/updatefile/file/20190411083442_47476.pdf) eMMC (basically flash) storage -- this appears to be 8GiB (gigabytes)
 * AXP209 power management
 * metal can AP6210 -- an apparently unused Wifi + Bluetooth module
