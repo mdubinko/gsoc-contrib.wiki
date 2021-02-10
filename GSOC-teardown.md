@@ -1,6 +1,8 @@
 [Xiegu GSOC](https://www.radioddity.com/products/xiegu-gsoc) teardown
 This device is marketed as a "Universal" controller and data terminal. Let's see how universal it is.
 
+Disclaimer: I'm working off a dataset of one. Some of the oddities I observed may well be specific to the particular unit I have (which is a warranty replacement--not sure whether this is fresh off the factory line, or somehow otherwise refurbished). If you have additional info, I'll include it here. If you're worried about breaking the warranty sticker, there's a fair bit that you can see just by removing the endcaps and maybe using a flashlight.
+
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Right_Endcap.jpg)
 Fig 1: Outer shell, right endcap. Unless noted, all fasteners require a 2mm hex driver.
 
