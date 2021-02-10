@@ -28,12 +28,13 @@ The area around the rectangular yellow transformer, which seems to be a switchin
 Visible silicon:
 * Cirrus Logic [CS4272](https://www.cirrus.com/products/cs4272/) 28-pin SSOP - 24-Bit, 192 kHz Stereo Codec
 * [5351](https://cdn-shop.adafruit.com/datasheets/Si5351.pdf) popular RF clock generator
-* N5532 low noise op amp
+* N5532 low noise op amp (2x)
+* 4075-2 A#846 3288 ultra low noise amplifier (2x)
 * LM386 audio amplifier near speaker connector
 * 4925D power mosfet
+* 5066 J8657 RF module
 * LTGKR LT3999 DC/DC driver
-* 4075-2 A#846 3288 ultra low noise amplifier
-* 5066 J8657 maybe RF power module?
+* DB2SP LMR14020 Simple Switcher 40V 2A 2.2MHz Step-Down Converter
 
 Topmost relay has visible burn marks? Maybe flux?
 
