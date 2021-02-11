@@ -3,6 +3,14 @@ This device is marketed as a "Universal" controller and data terminal. Let's see
 
 Disclaimer: I'm working off a dataset of one. Some of the oddities I observed may well be specific to the particular unit I have (which is a warranty replacement--not sure whether this is fresh off the factory line, or somehow otherwise refurbished). If you have additional info, I'll include it here. If you're worried about breaking the warranty sticker, there's a fair bit that you can see just by removing the endcaps and maybe using a flashlight.
 
+**How you can help: Send me a screen shot (or just manually copy the text) of the initial boot-up screen, immediately after the U-Boot line.**
+**My original pre-order unit did not say CubieBoard2, but the replacement one did. Although it also had a different firmware version.**
+**Do you get a Cubieboard2 line on boot? Let me know, along with when you received your unit & firmware version.**
+
+
+***
+
+
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Right_Endcap.jpg)
 Fig 1: Outer shell, right endcap. Unless noted, all fasteners require a 2mm hex driver.
 
