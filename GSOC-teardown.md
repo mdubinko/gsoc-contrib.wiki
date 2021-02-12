@@ -39,14 +39,14 @@ Visible silicon:
 * N5532 low noise op amp (2x)
 * 4075-2 A#846 3288 ultra low noise amplifier (2x)
 * LM386 audio amplifier near speaker connector
-* 4925D power mosfet
+* 4925D p-channel power mosfet (reverse polarity protection)
 * 5066 J8657 RF module
 * LTGKR LT3999 DC/DC driver
 * DB2SP LMR14020 Simple Switcher 40V 2A 2.2MHz Step-Down Converter
 
-Topmost relay has visible burn marks? Maybe flux?
+Topmost relay has visible burn marks or maybe flux?
 
-Note the separate ground plane on the power supply section of the board, with generous isolation. The bare parts of the board allow one to see through the board against a strong light. This is a two-layer board.
+Note the separate ground planes on the power supply and RF sections of the board, with generous isolation. The several bare parts of the board allow one to see through the board against a strong light. This is a two-layer board.
 
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Front_Panel_Removed.jpg)
 Fig 7: Behind the front panel
@@ -60,6 +60,8 @@ The front and back boards are held together with a 2x25 connector, that requires
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Front_Board.jpg)
 Fig 8: Backside of the front board
 
+This is a 4-layer board. Near the rotary controller, the red wire drops into a via that doesn't come out the other side.
+
 There is a bodge on the smaller ribbon cable/flex PCB for the touchscreen.
 
 Immediately visible silicon:
@@ -69,22 +71,22 @@ Immediately visible silicon:
 
 Note unpopulated connector footprints & flat flex connectors. The top-right footprint might be USB micro/OTG. Along the bottom edge next to the rotary encoder cutout is a two pin connector. Battery?? And on either side of the populated flat flex connectors, are two unpopulated ones. Not sure what those are for.
 
-The LCD connector is a 40-pin Low Voltage Differential Signaling (LVDS) connection, directly supported by the A20. From the PCB layout, though, it's hard to see how traces get from the connector to central mainboard. The opposite side of this board is almost entirely covered by an LCD panel that is quite aggressively stuck down, complicating the tracing of any vias in the PCB.
+The LCD connector is a 40-pin Low Voltage Differential Signaling (LVDS) connection, directly supported by the A20. The connections lead to the the lower-left side of the central module. The opposite side of this board is almost entirely covered by an LCD panel that is quite aggressively stuck down, further complicating the tracing of any vias through the PCB.
 
 And wow, that's a CR1220 lithium battery buried all the way down here.
 
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Cubieboard2.jpg)
 Fig 9: Cubieboard2
 
-The central castellated board is identified in boot messages as a Cubieboard2, and in fact is an [Einstein A20](https://www.aliexpress.com/item/32813505623.html) variant of the Cubieboard. Note the unpopulated RF connectors. Even if this board supports wifi, there are no antennas to be seen. (Not that they'd work well inside a metal box.)
+The central castellated board is identified in boot messages as a Cubieboard2, and in fact is an [Einstein A20](https://www.aliexpress.com/item/32813505623.html) variant of the Cubieboard. These go for $59 on Ali Express. Note the unpopulated RF connectors. Even if this board supports wifi, there are no antennas to be seen. (Not that they'd work well inside a metal box.)
 
-I wonder what those tactile switches would do to a running GSOC...
+I wonder what those tactile switches would do to a running GSOC... The RX and TX lines run out to the edge of the board, to an unpopulated connector.
 
 In situ, the shield (with original fingerprints) was already partially off. If this is common outcome of the manufacturing process, it might help explain some of the RF spurs users have reported.
 
 Visible silicon:
 * Allwinner A20 dual core Cortex A7 + GPU
-* 2x Skhyinx [H5TQ4G63CFR](https://www.skhynix.com/eolproducts.view.do?pronm=DDR3+SDRAM&srnm=H5TQ4G63CFR&rk=19&rc=consumer) (NWMGU501HN) SDRAM DDR3 each 4Gib (gigabit) for a total of 1GiB (gigabyte) RAM
+* 2x Skhynix [H5TQ4G63CFR](https://www.skhynix.com/eolproducts.view.do?pronm=DDR3+SDRAM&srnm=H5TQ4G63CFR&rk=19&rc=consumer) (NWMGU501HN) SDRAM DDR3 each 4Gib (gigabit) for a total of 1GiB (gigabyte) RAM
 * FORESEE [NCEMAM6G-08G](http://www.kindlehk.com/updatefile/file/20190411083442_47476.pdf) eMMC (basically flash) storage -- this appears to be 8GiB (gigabytes)
 * AXP209 power management
 * metal can AP6210 -- an apparently unused Wifi + Bluetooth module
