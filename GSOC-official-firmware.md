@@ -1,12 +1,12 @@
-Official firmware updates can be examined (as of v1.2) as follows.
+Official firmware updates can be examined (as of v1.3) as follows.
 
-# Unpacking the firmware
+# Unpacking the firmware (requires Linux)
 
     % sudo fdisk -l sdcard.img
 
 =>
 
-    Disk sdcard.img: 1 GiB, 1085276160 bytes, 2119680 sectors
+    Disk sdcard.img: 811 MiB, 850395136 bytes, 1660928 sectors
     Units: sectors of 1 * 512 = 512 bytes
     Sector size (logical/physical): 512 bytes / 512 bytes
     I/O size (minimum/optimal): 512 bytes / 512 bytes
@@ -15,8 +15,8 @@ Official firmware updates can be examined (as of v1.2) as follows.
     
     Device      Boot   Start     End Sectors  Size Id Type
     sdcard.img1 *       2048   22527   20480   10M  c W95 FAT32 (LBA)
-    sdcard.img2        22528 1071103 1048576  512M 83 Linux
-    sdcard.img3      1071104 2119679 1048576  512M  c W95 FAT32 (LBA)
+    sdcard.img2        22528  841727  819200  400M 83 Linux
+    sdcard.img3       841728 1660927  819200  400M  c W95 FAT32 (LBA)
 
  
 
