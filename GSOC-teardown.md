@@ -29,8 +29,6 @@ Fig 5: Back side. The entire back face hinges open (held only by the warranty st
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Back_Board.jpg)
 Fig 6: Revealing the backside interface board.
 
-The area around the rectangular yellow transformer, which seems to be a switching power supply, has markings and clips for an RF shield, though none present.
-
 **IMPORTANT NOTE:** the indicated fastener (upper left) can NOT be removed from this side--there is an inaccessible nut holding it in place. In general, if a hex bolt seems too difficult to turn, look for another way in.
 
 Visible silicon:
@@ -48,6 +46,27 @@ Topmost relay has visible burn marks or maybe flux?
 
 Note the separate ground planes on the power supply and RF sections of the board, with generous isolation. The several bare parts of the board allow one to see through the board against a strong light. This is a two-layer board.
 
+The DB9 connector seems to basically match that on the display-head of a G90, as the GSOC here plays the same role.
+
+    1 2 3 4 5
+     6 7 8 9
+
+    Pin 1 = +V (powers a 3.3v regulator that seems to feed some nearby protection (?) circuits *
+    Pin 2 = snakes off to the other board. Serial?
+    Pin 3 = NC?
+    Pin 4 = snakes off to the other board. Power signal?
+    Pin 5 = GND (system ground; isolated from DC input ground & RF ground)
+    Pin 6, 7 = incoming audio from rig -- leads to input side of a low noise amp
+    Pin 8, 9 = outgoing audio to rig -- leads to output side of a low noise amp
+
+    * There is a fair amount of what looks like protection circuitry around pins 2, 6-9; SOT-23-5 package with no connection on pin 1 & GND on pin 3. Marking code "V5"... I can't identify the component...
+
+There is some modest reverse-polarity protection as the very first component on the incoming positive power line. Still wouldn't recommend testing it, though.
+
+The area around the rectangular yellow transformer, which seems to be a switching power supply, has markings and clips for an RF shield, though none present.
+
+The speaker has a 1.25mm pitch (JST GS) connector. Oddly, the red wire is connected to the analog ground. Not a big deal for an otherwise isolated monophonic speaker, but weird.
+
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Front_Panel_Removed.jpg)
 Fig 7: Behind the front panel
 
@@ -60,29 +79,29 @@ The front and back boards are held together with a 2x25 connector, that requires
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Front_Board.jpg)
 Fig 8: Backside of the front board
 
-This is a 4-layer board. Near the rotary controller, the red wire drops into a via that doesn't come out the other side.
+This is a 4-layer board. Near the rotary controller, the red wire drops into a via that doesn't go anywhere on the other side, and it shows continuity to the 3v3 bus.
 
-There is a bodge on the smaller ribbon cable/flex PCB for the touchscreen.
+There is a noticeable bodge on the smaller ribbon cable/flex PCB for the touchscreen.
 
 Immediately visible silicon:
 * STM32 F103C8T6 Cortex M3 microcontroller
-* GT811 inside smaller Flex PCB - touch screen controller
+* GT811 taped inside smaller FPC - touch screen controller
 * PCF8563 real time clock
-
-Note unpopulated connector footprints & flat flex connectors. The top-right footprint might be USB micro/OTG. Along the bottom edge next to the rotary encoder cutout is a two pin connector. Battery?? And on either side of the populated flat flex connectors, are two unpopulated ones. Not sure what those are for.
-
-The LCD connector is a 40-pin Low Voltage Differential Signaling (LVDS) connection, directly supported by the A20. The connections lead to the the lower-left side of the central module. The opposite side of this board is almost entirely covered by an LCD panel that is quite aggressively stuck down, further complicating the tracing of any vias through the PCB.
 
 And wow, that's a CR1220 lithium battery buried all the way down here.
 
+Note unpopulated connector footprints & flat flex connectors. The top-right footprint might be USB micro/OTG. Along the bottom edge next to the rotary encoder cutout is a two pin connector. Battery?? And on either side of the populated flat flex connectors, are two more unpopulated ones. One might be an alternate LCD connector. Not sure what the other might be for.
+
+The LCD connector is a 40-pin Low Voltage Differential Signaling (LVDS) connection, directly supported by the A20. The connections head over to the the lower-left side of the central module. The opposite side of this board is almost entirely covered by an LCD panel that is quite aggressively stuck down, further complicating the tracing of any vias through the PCB.
+
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Cubieboard2.jpg)
-Fig 9: Cubieboard2
-
-The central castellated board is identified in boot messages as a Cubieboard2, and in fact is an [Einstein A20](https://www.aliexpress.com/item/32813505623.html) variant of the Cubieboard. These go for $59 on Ali Express. Note the unpopulated RF connectors. Even if this board supports wifi, there are no antennas to be seen. (Not that they'd work well inside a metal box.)
-
-I wonder what those tactile switches would do to a running GSOC... The RX and TX lines run out to the edge of the board, to an unpopulated connector.
+Fig 9: Einstein A20 board. Shown rotated 180 from previous figure. Pin 1 is on the extreme lower-left.
 
 In situ, the shield (with original fingerprints) was already partially off. If this is common outcome of the manufacturing process, it might help explain some of the RF spurs users have reported.
+
+The central castellated board is identified in boot messages as a Cubieboard2, and in fact is an [Einstein A20](https://www.aliexpress.com/item/32813505623.html) variant of the Cubieboard. These go for $59 on Ali Express. Note the unpopulated RF connectors. Even if this board supports wifi, there are no antennas to be seen. (Not that they'd work well inside a metal box.) It has 200 pins, with pin one indicated on the top row at the right.
+
+I wonder what those tactile switches would do to a running GSOC... The RX and TX lines run out to the edge of the board, to an unpopulated connector.
 
 Visible silicon:
 * Allwinner A20 dual core Cortex A7 + GPU
@@ -91,10 +110,12 @@ Visible silicon:
 * AXP209 power management
 * metal can AP6210 -- an apparently unused Wifi + Bluetooth module
 
+Every product spec says there is 4GB of storage, but physically here we have 8. There may be a software limitation or inaccessible partition. Will need to get shell access to be sure!
+
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Back_Board_Opposite.jpg)
-Fig 10: For completeness, the opposite side of the back board, freed from the metal chassis.
+Fig 10: For completeness, the opposite side of the back board, finally freed from the metal chassis.
 
 No idea what kind of trauma was inflicted on those solder connections for the DB9 connector...
 
-Call to action: help me write new firmware for this project. Contact me!
+Call to action: help me write new firmware for this project. If you have knowledge about embedded Linux or just a willingness to learn, contact me!
 
