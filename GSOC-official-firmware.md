@@ -18,7 +18,13 @@ Official firmware updates can be examined (as of v1.3) as follows.
     sdcard.img2        22528  841727  819200  400M 83 Linux
     sdcard.img3       841728 1660927  819200  400M  c W95 FAT32 (LBA)
 
- 
+ To mount the first/third partition: (replace 2048 below with the appropriate Start sector and 20480 with total Sectors)
+
+    sudo mount -t vfat -o loop,ro,offset=$((2048 * 512)),sizelimit=20480 sdcard.img /mnt/disk1
+
+And for the second one: (again, substitute in the appropriate Start sector)
+
+    sudo mount -t ext4 -o loop,ro,offset=$((22528 * 512)),sizelimit=819200 sdcard.img /mnt/disk2
 
 Partition 1 contains boot files, based on the ARM U-Boot system
 
