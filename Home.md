@@ -10,3 +10,7 @@ Specific requests for documentation include:
 * and more...
 
 YOU can help improve this documentation by contributing.
+
+Lastly, a helpful note about warranty stickers…
+
+https://uspirg.org/news/usp/after-warning-companies-void-warranty-if-removed-are-illegal-ftc-expanding-their
