@@ -9,3 +9,4 @@ https://linux-sunxi.org/U-Boot
 Another A20 devicetree:
 https://github.com/evgenyhawk/einstein-a20/blob/master/u-boot/arch/arm/dts/sun7i-a20-einstein.dts
 
+Wifi config https://theiotlearninginitiative.gitbook.io/embedded-linux/subsystems/wifi
