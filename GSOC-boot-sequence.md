@@ -1,13 +1,13 @@
 WIP FW revision 1.3
 
-There are 3 partitions on the update image ([details](https://github.com/mdubinko/gsoc-contrib/wiki/GSOC-official-firmware)) and it looks like 3 partitions on the emmc, plus potentially USB and SD cards, so things get a little confusing.
+There are 3 partitions on the update image ([details](https://github.com/mdubinko/gsoc-contrib/wiki/GSOC-official-firmware)) plus potentially filesystems on USB and SD cards, so things get a little confusing.
 
-### auto_login
+### SD auto_login
 
     invoke emmc_install.sh | tee /dev/tty0
 
 
-### emmc_install
+### SD emmc_install
 
 What do these fdisk inputs map to? (Especially the initial '2')
 
