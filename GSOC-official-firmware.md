@@ -30,6 +30,6 @@ Partition 1 contains boot files, based on the ARM U-Boot system
 
 Partition 3 contains a a single file rootfs.tar, which unpacks to a complete Linux filesystem including binaries and config files. Depending on how your your OS mounts the SD card, this may be what you see if you insert the SD card into your computer.
 
-Partition 2, which requires the ability to mount an ext4 filesystem, seems to be another copy (already unpacked) of partition 3.
+Partition 2, which requires the ability to mount an ext4 filesystem, seems to be an exact copy (already unpacked) of partition 3.
 
-Partition 2 is operative when booting from the SD card (in other words, during the firmware update process) while the unpacked and copied filesystem from Partition 3 is operative during normal GSOC operation.
+Partition 2 is operative when booting from the SD card (in other words, during the firmware update process) while the unpacked and copied filesystem from Partition 3 is operative from main eMMC storage during normal GSOC operation.
