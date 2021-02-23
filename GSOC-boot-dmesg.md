@@ -1,3 +1,5 @@
+FW 1.3. During boot, an Apple keyboard and Realtek USB Wifi device were connected. Later I plugged in a different keyboard.
+
     [    0.000000] Booting Linux on physical CPU 0x0
     [    0.000000] Linux version 5.4.24 (jet@ubuntu) (gcc version 8.3.0 (Buildroot 2020.02-rc3)) #72 SMP Mon Dec 21 15:32:32 HKT 2020
     [    0.000000] CPU: ARMv7 Processor [410fc074] revision 4 (ARMv7), cr=10c5387d
