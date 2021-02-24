@@ -97,6 +97,9 @@ The LCD connector is a 40-pin Low Voltage Differential Signaling (LVDS) connecti
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Cubieboard2.jpg)
 Fig 9: Einstein A20 board. Shown rotated 180 from previous figure. Pin 1 is on the extreme lower-left.
 
+Fig 9.1 Compare with this pre-release image released by the company:
+![](https://radioaficion.com/news/wp-content/uploads/2019/08/CPU-Board-Of-GSOC_.jpg)
+
 In situ, the shield (with original fingerprints) was already partially off. If this is common outcome of the manufacturing process, it might help explain some of the RF spurs users have reported.
 
 The central castellated board is identified in boot messages as a Cubieboard2, and in fact is an [Einstein A20](https://www.aliexpress.com/item/32813505623.html) variant of the Cubieboard. These go for $59 on Ali Express. Note the unpopulated RF connectors. Even if this board supports wifi, there are no antennas to be seen. (Not that they'd work well inside a metal box.) It has 200 pins, with pin one indicated on the top row at the right.
@@ -105,12 +108,12 @@ I wonder what those tactile switches would do to a running GSOC... The RX and TX
 
 Visible silicon:
 * Allwinner A20 dual core Cortex A7 + GPU
-* 2x Skhynix [H5TQ4G63CFR](https://www.skhynix.com/eolproducts.view.do?pronm=DDR3+SDRAM&srnm=H5TQ4G63CFR&rk=19&rc=consumer) (NWMGU501HN) SDRAM DDR3 each 4Gib (gigabit) for a total of 1GiB (gigabyte) RAM
+* 2x SKhynix [H5TQ4G63CFR](https://www.skhynix.com/eolproducts.view.do?pronm=DDR3+SDRAM&srnm=H5TQ4G63CFR&rk=19&rc=consumer) (NWMGU501HN) SDRAM DDR3 each 4Gib (gigabit) for a total of 1GiB (gigabyte) RAM
 * FORESEE [NCEMAM6G-08G](http://www.kindlehk.com/updatefile/file/20190411083442_47476.pdf) eMMC (basically flash) storage -- this appears to be 8GiB (gigabytes)
 * AXP209 power management
 * metal can AP6210 -- an apparently unused Wifi + Bluetooth module
 
-Every product spec says there is 4GB of storage, but physically here we have 8. There may be a software limitation or inaccessible partition. Will need to get shell access to be sure!
+Every product spec says there is 4GB of storage, but physically here we have 8. There may be a software limitation or inaccessible partition. Will need to [get shell access](https://github.com/mdubinko/gsoc-contrib/wiki/GSOC-jailbreak) to be sure!
 
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Back_Board_Opposite.jpg)
 Fig 10: For completeness, the opposite side of the back board, finally freed from the metal chassis.
