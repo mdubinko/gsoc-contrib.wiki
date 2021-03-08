@@ -7,11 +7,11 @@ Boot sequence: https://linux-sunxi.org/BROM (note: Einstein Boot Select is on pi
 
 Post-ROM Bootloader: https://linux-sunxi.org/U-Boot
 
-Potentially more boot images: https://www.armbian.com/cubieboard-2/#faq-section
-
 Another A20 devicetree:
 https://github.com/evgenyhawk/einstein-a20/blob/master/u-boot/arch/arm/dts/sun7i-a20-einstein.dts
 
 Wifi config https://theiotlearninginitiative.gitbook.io/embedded-linux/subsystems/wifi
 
 Hardware details: https://docs.armbian.com/Hardware_Allwinner-A20/
+
+Getting started/Cubieboard2: https://github.com/codeshredder/cubieboard2/blob/master/DevelopGuide.rst
