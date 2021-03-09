@@ -92,6 +92,8 @@ And wow, that's a CR1220 lithium battery buried all the way down here.
 
 Note unpopulated connector footprints & flat flex connectors. The top-right footprint might be USB micro/OTG. Along the bottom edge next to the rotary encoder cutout is a two pin connector. Battery?? And on either side of the populated flat flex connectors, are two more unpopulated ones. One might be an alternate LCD connector. Not sure what the other might be for.
 
+I'd really love to figure out what's on P14 on the left-hand side.
+
 The LCD connector is a 40-pin Low Voltage Differential Signaling (LVDS) connection, directly supported by the A20. The connections head over to the the lower-left side of the central module. The opposite side of this board is almost entirely covered by an LCD panel that is quite aggressively stuck down, further complicating the tracing of any vias through the PCB.
 
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Cubieboard2.jpg)
