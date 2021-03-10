@@ -17,3 +17,6 @@ Hardware details: https://docs.armbian.com/Hardware_Allwinner-A20/
 Getting started/Cubieboard2: https://github.com/codeshredder/cubieboard2/blob/master/DevelopGuide.rst
 
 Not Einstein but has some useful GPIO info: https://www.olimex.com/wiki/A20-OLinuXino-MICRO
+
+https://wiki.debian.org/HowToIdentifyADevice/USB
+
