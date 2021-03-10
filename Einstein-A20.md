@@ -17,6 +17,7 @@ Hardware details: https://docs.armbian.com/Hardware_Allwinner-A20/
 Getting started/Cubieboard2: https://github.com/codeshredder/cubieboard2/blob/master/DevelopGuide.rst
 
 I saw r8712u go by in dmesg. That potentially covers a lot of wifi adapters: https://deviwiki.com/wiki/R8712u
+Super useful: http://www.linux-usb.org/usb.ids
 
 Not Einstein but has some useful GPIO info: https://www.olimex.com/wiki/A20-OLinuXino-MICRO
 
