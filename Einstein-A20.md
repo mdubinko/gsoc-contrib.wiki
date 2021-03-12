@@ -2,6 +2,7 @@ I need a place to keep track of resources related to the SOM (System-on-module) 
 
 Techincal docs:
 https://mega.nz/folder/ZtwxCCJC#AIYHcTqz-ucjuzKnE9qD7A/folder/lgoxhK6I
+https://en.opensuse.org/HCL:Einstein_A20
 
 Boot sequence: https://linux-sunxi.org/BROM (note: Einstein Boot Select is on pin 168)
 
