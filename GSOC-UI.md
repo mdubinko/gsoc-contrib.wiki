@@ -5,6 +5,8 @@ Front panel buttons
 
 Interfaced via LRADC (Low rate Analog/Digital converter)
 
+https://github.com/torvalds/linux/blob/master/Documentation/devicetree/bindings/input/allwinner%2Csun4i-a10-lradc-keys.yaml
+
 Buttons:
 
     button-191 {
