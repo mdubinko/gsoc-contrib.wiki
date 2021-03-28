@@ -99,7 +99,7 @@ The LCD connector is a 40-pin Low Voltage Differential Signaling (LVDS) connecti
 ![](https://raw.githubusercontent.com/mdubinko/gsoc-contrib/main/teardown/Cubieboard2.jpg)
 Fig 9: Einstein A20 board. Shown rotated 180 from previous figure. Pin 1 is on the extreme lower-left.
 
-Fig 9.1 Compare with this pre-release image released by the company:
+Fig 9.1 Compare with this pre-release image released by the company: (This image is provided by radioaficion.com and does not fall under the content license of gsoc-contrib)
 ![](https://radioaficion.com/news/wp-content/uploads/2019/08/CPU-Board-Of-GSOC_.jpg)
 
 In situ, the shield (with original fingerprints) was already partially off. If this is common outcome of the manufacturing process, it might help explain some of the RF spurs users have reported.
