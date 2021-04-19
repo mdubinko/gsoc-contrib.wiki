@@ -1,3 +1,5 @@
+See also https://docs.embeddedarm.com/U-boot_commands
+
 FW 1.3
 
     => version
