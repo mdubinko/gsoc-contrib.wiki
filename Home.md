@@ -4,7 +4,7 @@ For the moment, this is a gathering place for any documentation about the [Xiegu
 
 If you are only interested in general discussion about GSOC (and other Xeigu products) your best bet is to join the moderated [XieguG90](https://xiegug90.groups.io/) discussion group.
 
-If you are interested in helping out with the technical discussion here, you can easily do so with your own a GSOC device. You do **not** need to crack open the case to be of assistance! Click on the 'Issues' link above to see what we're thinking about. Anything tagged "good first issue" may be a good place to start.
+If you are interested in helping out with the technical discussion here, you can easily do so with your own a GSOC device. You do **not** need to crack open the case to be of assistance! Click on the 'Issues' link above to see what we're thinking about. Anything tagged "no screwdriver needed" may be a good place to start.
 
 Specific requests for documentation include:
 
