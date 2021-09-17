@@ -1,3 +1,5 @@
+A good analysis of the GSOC/G90 head-to-body connection and protocol can be found here: https://github.com/zeroping/xiegu-g90-headprotocol/
+
 Notes and observations for interacting with the GSOC onboard hardware. The [devicetree](https://github.com/mdubinko/gsoc-contrib/blob/main/hwspec/devicetree.dts) is a good guide to much of this.
 
     # cat /sys/bus/i2c/devices/i2c-0/name
