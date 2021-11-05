@@ -46,5 +46,26 @@ Not sure if this test is strictly necessary, but it should work. I had trouble C
 ## Wifi
 
 Reported success with the following USB adapters
+* Adafruit USB Wifi (802.11b/g/n) Module. Ourlink branded; "RTl8192cu Chipset" (sic) https://www.adafruit.com/product/1012 Device ID: 0bda:8176
 * tp-link TL-WN821N
+
+/etc/network/interfaces should be: (this is just the part to add. Keep the existing lo: stuff)
+
+    iface wlan0 inet dhcp
+    allow-hotplug wlan0
+    pre-up wpa_supplicant -B -Dwext -i wlan0 -c /etc/wifi.conf
+    post-down killall -q wpa_supplicant
+
+Plug it in. Check dmesg for usbcore messages and drivers getting loaded, such as rtl8192cu
+
+wlan0 will appear in ifconfig
+
+/etc/wifi_auto_connect.sh will run to completion. (I created my own hotspot with the SSID and password mentioned in /etc/wifi.conf, but changing that file to your local settings should work too.)
+
+Commands like ping now 100% work. It shows up on my network as 'gsoc'.
+
+Be very careful with this if you don't 100% trust your firewall. The current firmware is likely NOT hardened for internet access.
+
+
+
 
