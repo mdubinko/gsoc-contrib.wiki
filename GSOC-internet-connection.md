@@ -45,4 +45,6 @@ Not sure if this test is strictly necessary, but it should work. I had trouble C
 
 ## Wifi
 
-In progress.
+Reported success with the following USB adapters
+* tp-link TL-WN821N
+
