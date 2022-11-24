@@ -53,6 +53,4 @@ You will need to change the root password in order to log in.  You can do that w
 chroot /mnt/emmc_p2
 passwd root
 ```
-Enter a strong root password
-
-TODO: how to modify main storage to boot to shell without SD card
+Enter a strong root password.
