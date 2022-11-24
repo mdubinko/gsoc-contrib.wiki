@@ -34,4 +34,25 @@ To access main storage:
     mkdir /mnt/emmc_p2
     mount /dev/mmcblk1p2  /mnt/emmc_p2
 
+### Modify /mnt/emmc_p2/etc/inittab for persistent terminal access
+
+Add the following under "#Put a getty on the serial port"
+```
+tty2::respawn:/sbin/getty -L tty2 0 vt100
+tty3::respawn:/sbin/getty -L tty3 0 vt100
+tty4::respawn:/sbin/getty -L tty4 0 vt100
+tty5::respawn:/sbin/getty -L tty5 0 vt100
+```
+
+This will allow you to access the shell by pressing ctrl+alt+f2, f3, through f5.  Ctrl+alt+f1 will switch back to the regular GSOC gui.
+
+**Change the root password**
+
+You will need to change the root password in order to log in.  You can do that with the following commands:
+```
+chroot /mnt/emmc_p2
+passwd root
+```
+Enter a strong root password
+
 TODO: how to modify main storage to boot to shell without SD card
