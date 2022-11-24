@@ -46,7 +46,7 @@ tty5::respawn:/sbin/getty -L tty5 0 vt100
 
 This will allow you to access the shell by pressing ctrl+alt+f2, f3, through f5.  Ctrl+alt+f1 will switch back to the regular GSOC gui.
 
-**Change the root password**
+### Change the root password
 
 You will need to change the root password in order to log in.  You can do that with the following commands:
 ```
